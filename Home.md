@@ -1,7 +1,6 @@
-
-#Home Page
+# Home Page
 Welcome to the Data_Analytics wiki!
-#Description
+# Description
 Home Page for Data Analytics Project
 ## Sub Section 1
 # Section 1
