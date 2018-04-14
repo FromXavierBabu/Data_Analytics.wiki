@@ -1,3 +1,4 @@
+[TOC]
 # Home Page
 Welcome to the Data_Analytics wiki!
 ## Description
